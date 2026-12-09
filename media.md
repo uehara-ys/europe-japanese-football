@@ -313,6 +313,7 @@
 - [Football Insider](https://www.footballinsider247.com/)（イングランド。コヴェントリーなどプレミアのクラブの試合ごとの選手採点。10点満点、寸評なしの選手あり）
 - [Aston Villa News and Views](https://www.astonvillanewsandviews.co.uk/)（アストン・ヴィラのファンサイト。試合レポート内に選手採点。10点満点、寸評あり）
 - [Weszło](https://weszlo.com/)（ポーランド。エクストラクラサの試合記事末尾に両チームの選手採点。10点満点・整数、寸評なし）
+- [SPOX](https://www.spox.com/)・[t-online](https://www.t-online.de/sport/)（ドイツ。バイエルンの欧州カップ戦などの「Noten und Einzelkritik」。ドイツ式1〜6、寸評あり）
 
 ## メモ（読めなかった媒体など）
 
