@@ -315,6 +315,7 @@
 - [Weszło](https://weszlo.com/)（ポーランド。エクストラクラサの試合記事末尾に両チームの選手採点。10点満点・整数、寸評なし）
 - [SPOX](https://www.spox.com/)・[t-online](https://www.t-online.de/sport/)（ドイツ。バイエルンの欧州カップ戦などの「Noten und Einzelkritik」。ドイツ式1〜6、寸評あり）
 - [Fussballdaten](https://www.fussballdaten.de/)（ドイツ。バイエルンの「Noten」。ドイツ式1〜6、0.5刻み、寸評あり）
+- [Sportstar](https://sportstar.thehindu.com/football/)（インド。The Hindu系のスポーツメディア。プレミアの注目試合の「player ratings」。10点満点、寸評なし。元記事が読めないときは KioskNews の転載で確認可）
 
 ## メモ（読めなかった媒体など）
 
