@@ -317,6 +317,7 @@
 - [Fussballdaten](https://www.fussballdaten.de/)（ドイツ。バイエルンの「Noten」。ドイツ式1〜6、0.5刻み、寸評あり）
 - [Sportstar](https://sportstar.thehindu.com/football/)（インド。The Hindu系のスポーツメディア。プレミアの注目試合の「player ratings」。10点満点、寸評なし。元記事が読めないときは KioskNews の転載で確認可）
 - [Sportowy24](https://sportowy24.pl/)（ポーランド。Gol24と同系。ヤギェウォニアの試合記事末尾に「oceny piłkarzy」。10点満点、寸評なし）
+- [Nostresport](https://nostresport.com/)（スペイン。バレンシアの試合ごとの「el 1x1 de los jugadores che」。10点満点とみられる（明記なし）、寸評あり）
 
 ## メモ（読めなかった媒体など）
 
