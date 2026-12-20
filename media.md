@@ -319,6 +319,7 @@
 - [Sportowy24](https://sportowy24.pl/)（ポーランド。Gol24と同系。ヤギェウォニアの試合記事末尾に「oceny piłkarzy」。10点満点、寸評なし）
 - [Nostresport](https://nostresport.com/)（スペイン。バレンシアの試合ごとの「el 1x1 de los jugadores che」。10点満点とみられる（明記なし）、寸評あり）
 - [Nova.rs](https://nova.rs/)・[Kurir](https://www.kurir.rs/)（セルビア。レッドスターの欧州カップ戦でも採点を掲載。Kurirは「Skener Kurira」、Nova.rsは試合記事の末尾。0.5刻み、寸評あり、短時間出場は採点なし）
+- [blue News（bluewin.ch イタリア語版）](https://www.bluewin.ch/it/sport/)（スイス。ルガーノの欧州カップ戦で「pagelle」。ルガーノの選手のみ採点）
 
 ## メモ（読めなかった媒体など）
 
