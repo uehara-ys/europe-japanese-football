@@ -321,6 +321,7 @@
 - [Nova.rs](https://nova.rs/)・[Kurir](https://www.kurir.rs/)（セルビア。レッドスターの欧州カップ戦でも採点を掲載。Kurirは「Skener Kurira」、Nova.rsは試合記事の末尾。0.5刻み、寸評あり、短時間出場は採点なし）
 - [blue News（bluewin.ch イタリア語版）](https://www.bluewin.ch/it/sport/)（スイス。ルガーノの欧州カップ戦で「pagelle」。ルガーノの選手のみ採点）
 - [MOPO（Hamburger Morgenpost）](https://www.mopo.de/sport/fc-st-pauli/)（ドイツ。ザンクトパウリの試合ごとの「Noten」。ドイツ式1〜6、0.5刻み、寸評あり。短時間出場は採点なし。元記事が読めないときは 1001RSS の転載で確認可）
+- [The Hard Tackle](https://thehardtackle.com/)（インド。プレミアの試合ごとの「Match Report and Player Ratings」。小数2桁の点数はデータ由来とみられるため寸評のみ使用）
 
 ## メモ（読めなかった媒体など）
 
